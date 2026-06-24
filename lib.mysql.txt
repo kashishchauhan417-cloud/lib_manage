@@ -1,0 +1,18 @@
+CREATE TABLE Books (
+    Book_ID INT PRIMARY KEY AUTO_INCREMENT,
+    BOOK_NAME VARCHAR(150) NOT NULL,
+    BOOK_AUTHOR VARCHAR(100) NOT NULL,
+    BOOK_QUANTITY INT(100)
+);
+INSERT INTO Books (BOOK_NAME, BOOK_AUTHOR, BOOK_QUANTITY)
+VALUES
+('Database Management System', 'Korth', 20),
+('Java Programming', 'Herbert Schildt', 15),
+('Python Basics', 'John Doe', 25),
+('C Programming', 'Dennis Ritchie', 18),
+('Operating Systems', 'Galvin', 12),
+('Computer Networks', 'Andrew Tanenbaum', 10),
+('Data Structures', 'Seymour Lipschutz', 22),
+('Web Development', 'Robin Nixon', 14),
+('Artificial Intelligence', 'Stuart Russell', 8),
+('Machine Learning', 'Tom Mitchell', 6);
